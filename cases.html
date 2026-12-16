@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Проекты и кейсы компании NORDLINE.">
+    <title>Кейсы — NORDLINE</title>
+
+    <!-- Шрифт -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Bootstrap + иконки -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Наши стили -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- НАВИГАЦИЯ -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">NORD<span>LINE</span></a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Меню">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Услуги разработки</a></li>
+                    <li class="nav-item"><a class="nav-link" href="team.html">Команда</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="cases.html">Кейсы</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Контакты</a></li>
+                </ul>
+                <a href="contact.html" class="btn-main">Оставить заявку</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- ЗАГОЛОВОК СТРАНИЦЫ -->
+        <div class="page-header">
+            <div class="container">
+                <div class="breadcrumb-line"><a href="index.html">Главная</a> / Кейсы</div>
+                <h1>Наши <span>кейсы</span></h1>
+                <p>Примеры проектов, которые мы создали для наших клиентов.</p>
+            </div>
+        </div>
+
+        <section>
+            <div class="container">
+                <div class="text-center mb-5">
+                    <button class="filter-btn active" data-filter="all">Все</button>
+                    <button class="filter-btn" data-filter="web">Сайты</button>
+                    <button class="filter-btn" data-filter="mobile">Приложения</button>
+                    <button class="filter-btn" data-filter="crm">CRM</button>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4 case-item" data-category="web">
+                        <div class="card-box case">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700" alt="Корпоративный сайт для строительной компании">
+                            <div class="info">
+                                <span class="badge bg-primary mb-2">Веб-сайт</span>
+                                <h4>Корпоративный сайт для строительной компании</h4>
+                                <p class="text-secondary">Сайт с каталогом объектов, формой заявки и админ-панелью.</p>
+                                <div class="result"><i class="bi bi-graph-up-arrow me-2"></i>+60% заявок с сайта</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 case-item" data-category="mobile">
+                        <div class="card-box case">
+                            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=700" alt="Приложение доставки еды">
+                            <div class="info">
+                                <span class="badge bg-primary mb-2">Мобильное приложение</span>
+                                <h4>Приложение доставки еды</h4>
+                                <p class="text-secondary">Заказ, онлайн-оплата и отслеживание курьера на карте.</p>
+                                <div class="result"><i class="bi bi-graph-up-arrow me-2"></i>10 000+ скачиваний</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 case-item" data-category="crm">
+                        <div class="card-box case">
+                            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=700" alt="CRM для сети автосервисов">
+                            <div class="info">
+                                <span class="badge bg-primary mb-2">CRM-система</span>
+                                <h4>CRM для сети автосервисов</h4>
+                                <p class="text-secondary">Запись клиентов, учёт запчастей и отчёты для руководителя.</p>
+                                <div class="result"><i class="bi bi-graph-up-arrow me-2"></i>−40% времени на учёт</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 case-item" data-category="web">
+                        <div class="card-box case">
+                            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=700" alt="Интернет-магазин одежды">
+                            <div class="info">
+                                <span class="badge bg-primary mb-2">Интернет-магазин</span>
+                                <h4>Интернет-магазин одежды</h4>
+                                <p class="text-secondary">Каталог на 2 000 товаров, фильтры и оплата картой.</p>
+                                <div class="result"><i class="bi bi-graph-up-arrow me-2"></i>Продажи ×2 за 3 месяца</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 case-item" data-category="mobile">
+                        <div class="card-box case">
+                            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=700" alt="Фитнес-приложение">
+                            <div class="info">
+                                <span class="badge bg-primary mb-2">Мобильное приложение</span>
+                                <h4>Фитнес-приложение</h4>
+                                <p class="text-secondary">Тренировки, абонементы и запись к тренеру.</p>
+                                <div class="result"><i class="bi bi-graph-up-arrow me-2"></i>4,8 ★ в App Store</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 case-item" data-category="crm">
+                        <div class="card-box case">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=700" alt="Система учёта для склада">
+                            <div class="info">
+                                <span class="badge bg-primary mb-2">Автоматизация</span>
+                                <h4>Система учёта для склада</h4>
+                                <p class="text-secondary">Приход, расход и остатки товаров в реальном времени.</p>
+                                <div class="result"><i class="bi bi-graph-up-arrow me-2"></i>Ошибки учёта −90%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="pt-0">
+            <div class="container">
+                <div class="cta">
+                    <div class="row align-items-center g-4">
+                        <div class="col-lg-8">
+                            <h2>Есть идея для проекта?</h2>
+                            <p class="mb-0">Расскажите нам о задаче — подготовим оценку сроков и стоимости бесплатно.</p>
+                        </div>
+                        <div class="col-lg-4 text-lg-end">
+                            <a href="contact.html" class="btn-dark-main">Обсудить проект →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ФУТЕР -->
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <a class="navbar-brand fs-3 fw-bold text-white" href="index.html">NORD<span style="color:#39c6e8">LINE</span></a>
+                    <p class="mt-3">IT-компания полного цикла: разрабатываем сайты, мобильные приложения и программы для бизнеса.</p>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h5>Страницы</h5>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="team.html">Команда</a></li>
+                        <li><a href="cases.html">Кейсы</a></li>
+                        <li><a href="contact.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h5>Услуги</h5>
+                    <ul>
+                        <li><a href="services.html">Веб-разработка</a></li>
+                        <li><a href="services.html">Мобильные приложения</a></li>
+                        <li><a href="services.html">CRM-системы</a></li>
+                        <li><a href="services.html">UI/UX дизайн</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5>Контакты</h5>
+                    <ul>
+                        <li><i class="bi bi-geo-alt me-2"></i>г. Бишкек, Кыргызстан</li>
+                        <li><i class="bi bi-telephone me-2"></i><a href="tel:+996700000000">+996 700 000 000</a></li>
+                        <li><i class="bi bi-envelope me-2"></i><a href="mailto:info@nordline.com">info@nordline.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copy">© <span id="year">2026</span> NORDLINE. Все права защищены.</div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
